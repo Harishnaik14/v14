@@ -64,3 +64,6 @@ RuntimeError: GHOST_MASTER_KEY environment variable is missing.
 2026-12-11 00:18:06,687 - INFO - Decryption request received.
 2026-12-11 00:18:06,715 - INFO - Decryption successful.
 2026-12-11 00:18:06,722 - INFO - TXT and PDF files created.
+2026-12-11 00:20:31,012 - INFO - Decryption request received.
+2026-12-11 00:20:31,046 - INFO - Decryption successful.
+2026-12-11 00:20:31,046 - INFO - TXT and PDF files created.

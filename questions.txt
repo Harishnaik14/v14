@@ -1,0 +1,271 @@
+
+Mechanics & Kinematics
+
+1. What is the SI unit of impulse?
+	• A) N/s
+	• B) N⋅s
+	• C) kg⋅m/s²
+	• D) J⋅s
+2. A ball is thrown vertically upward with a velocity of 20 m/s. What is the maximum height reached? (g = 10 m/s²)
+	• A) 10 m
+	• B) 20 m
+	• C) 40 m
+	• D) 200 m
+3. Which of Newton's laws defines force quantitatively?
+	• A) First Law
+	• B) Second Law
+	• C) Third Law
+	• D) Law of Gravitation
+4. The area under a velocity-time graph represents:
+	• A) Acceleration
+	• B) Displacement
+	• C) Force
+	• D) Momentum
+5. At what angle of projection is the horizontal range of a projectile maximum?
+	• A) 30°
+	• B) 45°
+	• C) 60°
+	• D) 90°
+6. If the kinetic energy of a body is quadrupled, its linear momentum becomes:
+	• A) Half
+	• B) Double
+	• C) Four times
+	• D) Eight times
+7. Which of the following is a non-conservative force?
+	• A) Gravitational force
+	• B) Electrostatic force
+	• C) Frictional force
+	• D) Elastic spring force
+8. The moment of inertia of a solid cylinder of mass M and radius R about its own central axis is:
+	• A) MR²
+	• B) \(\frac{1}{2}MR^2\)
+	• C) \(\frac{2}{5}MR^2\)
+	• D) \(\frac{1}{4}MR^2\)
+9. Escape velocity from the surface of the Earth is approximately:
+	• A) 7.9 km/s
+	• B) 9.8 km/s
+	• C) 11.2 km/s
+	• D) 15.0 km/s
+10. What is the value of acceleration due to gravity at the center of the Earth?
+	• A) 9.8 m/s²
+	• B) Infinity
+	• C) Zero
+	• D) 4.9 m/s²
+
+Properties of Matter & Waves
+
+11. Bernoulli’s principle is based on the conservation of:
+	• A) Mass
+	• B) Momentum
+	• C) Energy
+	• D) Angular momentum
+12. Spherical shape of small raindrops is due to:
+	• A) Viscosity
+	• B) Surface tension
+	• C) Atmospheric pressure
+	• D) Gravity
+13. Which modulus of elasticity is involved in stretching a wire?
+	• A) Bulk modulus
+	• B) Shear modulus
+	• C) Young’s modulus
+	• D) Compressibility
+14. In Simple Harmonic Motion (SHM), the acceleration is maximum at:
+	• A) The mean position
+	• B) The extreme positions
+	• C) Halfway between mean and extreme
+	• D) Everywhere equally
+15. Sound waves in air are:
+	• A) Transverse waves
+	• B) Longitudinal waves
+	• C) Electromagnetic waves
+	• D) Matter waves
+16. The phenomenon responsible for the change in frequency of sound due to relative motion between source and observer is:
+	• A) Interference
+	• B) Diffraction
+	• C) Doppler effect
+	• D) Resonance
+17. What is the time period of a seconds pendulum?
+	• A) 1 second
+	• B) 2 seconds
+	• C) 0.5 seconds
+	• D) 4 seconds
+18. Which property of a sound wave determines its loudness?
+	• A) Frequency
+	• B) Wavelength
+	• C) Amplitude
+	• D) Speed
+
+Heat & Thermodynamics
+
+19. At what temperature do the Celsius and Fahrenheit scales show the same reading?
+	• A) 0°
+	• B) -40°
+	• C) 40°
+	• D) -273°
+20. The First Law of Thermodynamics is a restatement of the conservation of:
+	• A) Momentum
+	• B) Charge
+	• C) Energy
+	• D) Mass
+21. In an isothermal process, which physical quantity remains constant?
+	• A) Pressure
+	• B) Volume
+	• C) Temperature
+	• D) Entropy
+22. Which mode of heat transfer does not require a material medium?
+	• A) Conduction
+	• B) Convection
+	• C) Radiation
+	• D) Advection
+23. According to the Second Law of Thermodynamics, the entropy of an isolated system always:
+	• A) Decreases
+	• B) Increases or remains constant
+	• C) Becomes zero
+	• D) Oscillates
+24. The efficiency of a Carnot engine depends on:
+	• A) The working substance
+	• B) The temperatures of the source and sink
+	• C) The size of the engine
+	• D) The pressure of the gas
+25. Water has its maximum density at:
+	• A) 0°C
+	• B) 4°C
+	• C) 100°C
+	• D) -4°C
+
+Electrostatics & Current Electricity
+
+26. The SI unit of electric flux is:
+	• A) N⋅m²/C
+	• B) N/C
+	• C) V/m
+	• D) C/m²
+27. What is the electric field inside a hollow charged spherical conductor?
+	• A) Uniform and non-zero
+	• B) Zero
+	• C) Proportional to distance from center
+	• D) Inversely proportional to radius
+28. Three capacitors of 3 μF each are connected in series. Their equivalent capacitance is:
+	• A) 9 μF
+	• B) 3 μF
+	• C) 1 μF
+	• D) 0.33 μF
+29. Ohm’s law is valid only when:
+	• A) Current is very high
+	• B) Temperature remains constant
+	• C) Voltage is alternating
+	• D) Resistance is zero
+30. Kirchhoff’s junction rule (first law) is based on the conservation of:
+	• A) Energy
+	• B) Charge
+	• C) Momentum
+	• D) Mass
+31. If a wire is stretched to double its original length, its resistance becomes:
+	• A) Two times
+	• B) Four times
+	• C) Half
+	• D) One-fourth
+32. Which instrument is used to measure electromotive force (EMF) accurately without drawing current?
+	• A) Voltmeter
+	• B) Ammeter
+	• C) Potentiometer
+	• D) Galvanometer
+
+Magnetism & Electromagnetism
+
+33. The SI unit of magnetic flux density (magnetic field) is:
+	• A) Weber
+	• B) Tesla
+	• C) Henry
+	• D) Gauss
+34. Lenz’s law is a direct consequence of the law of conservation of:
+	• A) Charge
+	• B) Momentum
+	• C) Energy
+	• D) Angular momentum
+35. A transformer works on the principle of:
+	• A) Self-induction
+	• B) Mutual induction
+	• C) Eddy currents
+	• D) Electrostatic induction
+36. What is the power factor of a purely inductive AC circuit?
+	• A) 1
+	• B) 0.5
+	• C) 0
+	• D) ∞
+37. A charged particle moving parallel to a uniform magnetic field experiences a magnetic force equal to:
+	• A) qvB
+	• B) \(\frac{qv}{B}\)
+	• C) Zero
+	• D) qB
+38. Which material is strongly attracted by a magnet?
+	• A) Diamagnetic
+	• B) Paramagnetic
+	• C) Ferromagnetic
+	• D) Non-magnetic
+
+Optics & Electromagnetic Waves
+
+39. Total internal reflection occurs when light travels from:
+	• A) Rarer to denser medium
+	• B) Denser to rarer medium at an angle greater than critical angle
+	• C) Vacuum to glass
+	• D) Air to water at any angle
+40. Which phenomenon proves the transverse nature of light waves?
+	• A) Interference
+	• B) Diffraction
+	• C) Polarization
+	• D) Refraction
+41. The power of a lens of focal length +50 cm is:
+	• A) +0.5 D
+	• B) +2 D
+	• C) -2 D
+	• D) +50 D
+42. The blue color of the clear sky is primarily due to:
+	• A) Dispersion of light
+	• B) Scattering of light
+	• C) Reflection of light
+	• D) Total internal reflection
+43. Which electromagnetic wave has the shortest wavelength?
+	• A) X-rays
+	• B) Ultraviolet rays
+	• C) Gamma rays
+	• D) Microwaves
+44. In Young’s double-slit experiment, if the distance between the slits is halved, the fringe width becomes:
+	• A) Half
+	• B) Double
+	• C) Four times
+	• D) Unchanged
+
+Modern Physics & Semiconductors
+
+45. The photoelectric effect demonstrates the:
+	• A) Wave nature of light
+	• B) Particle nature of light
+	• C) Magnetic nature of light
+	• D) Transverse nature of light
+46. The energy of a photon of frequency ν is given by:
+	• A) h / ν
+	• B) hν
+	• C) hν²
+	• D) c / hν
+47. Which particle has the same mass as an electron but a positive charge?
+	• A) Proton
+	• B) Neutron
+	• C) Positron
+	• D) Alpha particle
+48. Nuclear fusion reactions are the primary source of energy in:
+	• A) Nuclear reactors
+	• B) The Sun and stars
+	• C) Atom bombs
+	• D) Geothermal vents
+49. In an n-type semiconductor, the majority charge carriers are:
+	• A) Holes
+	• B) Electrons
+	• C) Protons
+	• D) Neutrons
+50. A Zener diode is primarily used as a:
+	• A) Rectifier
+	• B) Amplifier
+	• C) Voltage regulator
+	• D) Oscillator
