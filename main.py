@@ -5,7 +5,6 @@ import logging
 
 from pathlib import Path
 from io import BytesIO
-from pydantic import BaseModel
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import StreamingResponse
@@ -21,8 +20,6 @@ from reportlab.platypus import (
 )
 
 from encryption import encrypt_data, decrypt_data
-
-from key_manager import get_secure_master_key
 
 from release_policy import verify_release_time
 
@@ -299,11 +296,8 @@ def encrypt_paper():
 # ==========================================
 # DECRYPT PAPER AND GENERATE PDF
 # ==========================================
-class DecryptRequest(BaseModel):
-    encryption_key: str
-    
 @app.post("/decrypt-paper")
-def decrypt_paper(request: DecryptRequest):
+def decrypt_paper():
 
     try:
         logger.info("Decryption request received.")
@@ -321,29 +315,13 @@ def decrypt_paper(request: DecryptRequest):
                 detail="Encrypted paper not found."
             )
 
-        # STEP 2: Read encryption key
-        try:
-            master_key = base64.b64decode(
-                request.encryption_key,
-                validate=True
-            )
-        except Exception:
-            raise HTTPException(
-                status_code=401,
-                detail="Invalid encryption key."
-            )
+        # Use the same configured key used to encrypt the paper.
+        master_key = get_master_key()
 
-        # STEP 3: Validate key length
-        if len(master_key) != 32:
-            raise HTTPException(
-                status_code=401,
-                detail="Incorrect encryption key."
-            )
-
-        # STEP 4: Read encrypted paper
+        # STEP 2: Read encrypted paper
         encrypted_data = ENCRYPTED_FILE.read_bytes()
 
-        # STEP 5: Authenticate and decrypt
+        # STEP 3: Authenticate and decrypt
         try:
             decrypted_data = decrypt_data(
                 encrypted_data,
@@ -356,22 +334,22 @@ def decrypt_paper(request: DecryptRequest):
                 detail="Incorrect key or corrupted encrypted paper."
             )
 
-        # STEP 6: Generate PDF in memory
+        # STEP 4: Generate PDF in memory
         pdf_buffer = convert_text_to_pdf(
             decrypted_data
         )
 
-        # STEP 7: Save decrypted TXT
+        # STEP 5: Save decrypted TXT
         decrypted_txt = BASE_DIR / "questions.txt"
 
         decrypted_txt.write_bytes(decrypted_data)
 
-        # STEP 8: Save generated PDF
+        # STEP 6: Save generated PDF
         pdf_path = BASE_DIR / "GHOST_PAPER.pdf"
 
         pdf_path.write_bytes(pdf_buffer.getvalue())
 
-        # STEP 9: Prepare PDF for browser download
+        # STEP 7: Prepare PDF for browser download
         pdf_buffer.seek(0)
 
         logger.info("Decryption successful.")
